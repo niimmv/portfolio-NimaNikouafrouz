@@ -1,0 +1,729 @@
+/* ===== استایل‌های اصلی ===== */
+body {
+    background: #0f172a;
+    color: white;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: -2;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: #2563eb;
+    filter: blur(180px);
+    opacity: .25;
+    top: -120px;
+    right: -120px;
+    z-index: -1;
+}
+
+/* ===== ناوبری ===== */
+nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px 5%;
+    gap: 40px;
+    position: fixed;
+    width: 100%;
+    backdrop-filter: blur(15px);
+    background: rgba(15, 23, 42, .45);
+    border-bottom: 1px solid rgba(255,255,255,.05);
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+/* ===== اسم‌ها ===== */
+#fname-home {
+    color: #264fae;
+    position: relative;
+    top: 60px;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    padding-left: 30px;
+    margin: 0;
+}
+
+#lname-home {
+    color: white;
+    position: relative;
+    top: 45px;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    padding-left: 30px;
+    margin: 0;
+}
+
+
+
+/* ===== عکس ===== */
+img {
+    position: absolute;
+    top: 150px;
+    right: 20px;
+    width: 160px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(37, 99, 235, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ===== شغل ===== */
+.job {
+    position: relative;
+    top: 30px;
+    left: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #94a3b8;
+}
+
+.job h2 {
+    margin-top: 50px ;
+}
+
+/* ==== درباره من ==== */
+.container-about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container-about h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: #95b4fc;
+    text-align: center;
+    padding-bottom: 30px;
+
+}
+
+.aboutme {
+    max-width: 700px;          
+    width: 100%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #94a3b8;
+    background: rgba(37, 99, 235, 0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(37, 99, 235, 0.3);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 32px rgba(37, 99, 235, 0.2);
+    line-height: 1.8;
+
+}
+
+/* === skills === */
+.container-skill{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container-skill h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color: #95b4fc;
+    text-align: center;
+    padding-bottom: 30px;
+
+}
+
+.skill {
+    max-width: 400px;          
+    width: 100%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #94a3b8;
+    background: rgba(37, 99, 235, 0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(37, 99, 235, 0.3);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 32px rgba(37, 99, 235, 0.2);
+    line-height: 1.8;
+
+}
+
+/* ==== contact ==== */
+.contact-title h1 {
+    padding:80px 10%;
+    margin-top: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #264fae;
+    text-align: center;
+    font-size: 50px
+}
+
+.contact-title p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #d2daec;
+    text-align: center;
+    font-size: 20px;
+    margin: 10px;
+}
+
+.container-contact{
+
+display:flex;
+
+justify-content: center;
+
+
+gap:50px;
+
+}
+
+.container-contact input,
+.container-contact textarea{
+
+width:100%;
+
+max-width:550px;
+
+}
+
+form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+
+width:550px;
+
+
+}
+
+form input,
+form textarea,
+form button{
+
+width:100%;
+
+box-sizing:border-box;
+
+}
+
+
+
+input,
+textarea{
+
+background:#1e293b;
+
+border:none;
+
+outline:none;
+
+padding:20px;
+
+border-radius:15px;
+
+color:white;
+
+font-size:16px;
+
+transition:.3s;
+
+
+}
+
+input:focus,
+textarea:focus{
+
+box-shadow:0 0 20px #2563eb;
+
+}
+
+button {
+
+background:#2563eb;
+
+padding:20px;
+
+
+border:none;
+
+border-radius:15px;
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+
+}
+
+
+input,
+textarea{
+
+background:#1e293b;
+
+border:none;
+
+outline:none;
+
+padding:20px;
+
+border-radius:15px;
+
+color:white;
+
+font-size:16px;
+
+transition:.3s;
+
+}
+
+input:focus,
+textarea:focus{
+
+box-shadow:0 0 20px #2563eb;
+
+}
+
+button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 0 30px #2563eb;
+
+}
+
+
+/* ===== Projects ===== */
+
+.projects{
+
+    min-height:100vh;
+
+    padding:120px 10%;
+
+}
+
+.projects-title{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.projects-title h1{
+
+    color:#2563eb;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.projects-title p{
+
+    color:#94a3b8;
+
+    font-size:20px;
+
+}
+
+.projects-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+
+    gap:35px;
+
+    margin-bottom:70px;
+
+}
+
+.project-card{
+
+    background:rgba(37,99,235,.08);
+
+    border:1px solid rgba(37,99,235,.25);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    transition:.35s;
+
+    backdrop-filter:blur(10px);
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 35px rgba(37,99,235,.35);
+
+}
+
+.project-card h2{
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+.project-card p{
+
+    color:#94a3b8;
+
+    line-height:1.8;
+
+}
+
+.tech{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+    margin:25px 0;
+
+}
+
+.tech span{
+
+    padding:8px 15px;
+
+    border-radius:50px;
+
+    background:#1e293b;
+
+    color:#3b82f6;
+
+    font-size:14px;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.buttons a{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#2563eb;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.buttons a:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.github-card{
+
+    text-align:center;
+
+    background:rgba(37,99,235,.12);
+
+    border:1px solid rgba(37,99,235,.25);
+
+    border-radius:25px;
+
+    padding:50px;
+
+
+}
+
+.github-card h2{
+
+    font-size:38px;
+
+    color:white;
+
+}
+
+.github-card p{
+
+    color:#94a3b8;
+
+    margin:20px 0 35px;
+
+}
+
+.github-card a{
+
+    text-decoration:none;
+
+    display:inline-block;
+
+    padding:18px 40px;
+
+    border-radius:15px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.github-card a:hover{
+
+    box-shadow:0 0 30px #2563eb;
+
+    transform:translateY(-4px);
+
+}
+
+/* ============================================ */
+/* ===== MEDIA QUERIES (ریسپانسیو) ===== */
+/* ============================================ */
+
+/* ✅ تبلت (768px تا 1024px) */
+@media screen and (max-width: 1024px) {
+    nav {
+        padding: 15px 4%;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    #fname-home,
+    #lname-home {
+        font-size: 40px;
+        padding-left: 20px;
+    }
+
+    #fname-home {
+        top: 80px;
+    }
+
+    #lname-home {
+        top: 30px;
+    }
+
+    img {
+        width: 130px;
+        top: 130px;
+        right: 15px;
+    }
+
+    .job {
+        font-size: 16px;
+        left: 20px;
+    }
+}
+
+/* ✅ موبایل (تا 768px) */
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 5%;
+        gap: 15px;
+        position: relative;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 16px;
+        padding: 5px 8px;
+        display: block;
+    }
+
+    /* عکس */
+    img {
+        position: relative;
+        top: 0;
+        right: 0;
+        width: 120px;
+        display: block;
+        margin: 20px auto;
+    }
+
+    /* اسم‌ها */
+    #fname-home {
+        top: 0;
+        font-size: 35px;
+        padding-left: 15px;
+        text-align: center;
+    }
+
+    #lname-home {
+        top: 0;
+        font-size: 35px;
+        padding-left: 15px;
+        text-align: center;
+    }
+
+    /* شغل */
+    .job {
+        top: 0;
+        left: 0;
+        font-size: 16px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .job h2 {
+        font-size: 18px;
+    }
+
+    /* فضای بیشتر بین بخش‌ها */
+    .profile-home {
+        margin: 20px 0;
+    }
+}
+
+/* ✅ موبایل کوچک (تا 480px) */
+@media screen and (max-width: 480px) {
+    nav a {
+        font-size: 14px;
+        padding: 4px 6px;
+    }
+
+    #fname-home,
+    #lname-home {
+        font-size: 28px;
+        padding-left: 10px;
+    }
+
+    img {
+        width: 100px;
+    }
+
+    .job {
+        font-size: 14px;
+    }
+
+    .job h2 {
+        font-size: 16px;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    /* حذف افکت‌های سنگین برای موبایل */
+    body::after {
+        width: 300px;
+        height: 300px;
+        filter: blur(120px);
+    }
+}
+
+/* ✅ نمایش درست منوها در حالت موبایل */
+@media screen and (max-width: 768px) {
+    .Nav-home {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        width: 100%;
+    }
+
+    .Nav-home li {
+        display: inline-block;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .container {
+
+        font-size: 5px;
+
+     }
+
+}
+
